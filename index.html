@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Của Tôi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="#">Blog Của Tôi</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#posts">Bài viết</a></li>
+                <li><a href="#">Giới thiệu</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Chào mừng đến với Blog</h1>
+            <p>Chia sẻ kiến thức, kinh nghiệm và đam mê công nghệ</p>
+        </section>
+
+        <section class="posts" id="posts">
+            <h2>Bài viết mới nhất</h2>
+            
+            <article class="post-card">
+                <div class="post-image">
+                    <img src="https://picsum.photos/800/400?random=4" alt="Học HTML cơ bản" loading="lazy">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">Tutorial</span>
+                    <h3><a href="posts/hoc-html-co-ban.html">Học HTML cơ bản cho người mới bắt đầu</a></h3>
+                    <p>Hướng dẫn chi tiết về HTML từ cơ bản đến nâng cao, phù hợp cho người mới...</p>
+                    <div class="post-meta">
+                        <span class="date">04/07/2026</span>
+                        <span class="read-time">8 phút đọc</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="post-card">
+                <div class="post-image">
+                    <img src="https://picsum.photos/800/400?random=1" alt="Học lập trình web" loading="lazy">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">Công nghệ</span>
+                    <h3><a href="#">Học lập trình web từ đầu</a></h3>
+                    <p>Hướng dẫn chi tiết cho người mới bắt đầu học HTML, CSS và JavaScript...</p>
+                    <div class="post-meta">
+                        <span class="date">01/07/2026</span>
+                        <span class="read-time">5 phút đọc</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="post-card">
+                <div class="post-image">
+                    <img src="https://picsum.photos/800/400?random=2" alt="Công cụ developer" loading="lazy">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">Kinh nghiệm</span>
+                    <h3><a href="#">10 công cụ miễn phí cho developer</a></h3>
+                    <p>Tổ hợp các công cụ giúp tăng năng suất lập trình viên...</p>
+                    <div class="post-meta">
+                        <span class="date">28/06/2026</span>
+                        <span class="read-time">7 phút đọc</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="post-card">
+                <div class="post-image">
+                    <img src="https://picsum.photos/800/400?random=3" alt="GitHub Pages" loading="lazy">
+                </div>
+                <div class="post-content">
+                    <span class="post-category">Tutorial</span>
+                    <h3><a href="#">Tạo blog miễn phí với GitHub Pages</a></h3>
+                    <p>Hướng dẫn từng bước để có blog riêng hoàn toàn miễn phí...</p>
+                    <div class="post-meta">
+                        <span class="date">25/06/2026</span>
+                        <span class="read-time">10 phút đọc</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Blog Của Tôi. Tất cả quyền được bảo lưu.</p>
+            <div class="social-links">
+                <a href="#">GitHub</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

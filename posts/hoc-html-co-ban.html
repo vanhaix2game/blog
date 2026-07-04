@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hướng dẫn học HTML cơ bản cho người mới bắt đầu. Tìm hiểu về các thẻ HTML, cấu trúc trang web và cách tạo trang web đầu tiên.">
+    <meta name="keywords" content="HTML, học HTML, web development, lập trình web">
+    <title>Học HTML cơ bản cho người mới bắt đầu | Blog Của Tôi</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .post-detail {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        .post-detail h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #1f2937;
+        }
+        .post-detail .meta {
+            color: #6b7280;
+            margin-bottom: 2rem;
+        }
+        .post-detail h2 {
+            font-size: 1.5rem;
+            margin: 2rem 0 1rem;
+            color: #1f2937;
+        }
+        .post-detail p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+        .post-detail code {
+            background: #f3f4f6;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+        .post-detail pre {
+            background: #1f2937;
+            color: #e5e7eb;
+            padding: 1.5rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+        .post-detail pre code {
+            background: transparent;
+            padding: 0;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="../index.html">Blog Của Tôi</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Trang chủ</a></li>
+                <li><a href="../index.html#posts">Bài viết</a></li>
+                <li><a href="#">Giới thiệu</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article class="post-detail">
+            <a href="../index.html" class="back-link">← Quay lại trang chủ</a>
+            
+            <span class="post-category">Tutorial</span>
+            <h1>Học HTML cơ bản cho người mới bắt đầu</h1>
+            <div class="meta">
+                <span class="date">04/07/2026</span>
+                <span class="read-time">8 phút đọc</span>
+            </div>
+
+            <p>HTML (HyperText Markup Language) là ngôn ngữ đánh dấu cơ bản nhất để tạo trang web. Trong bài viết này, chúng ta sẽ tìm hiểu những kiến thức cơ bản nhất để bắt đầu học HTML.</p>
+
+            <h2>1. HTML là gì?</h2>
+            <p>HTML không phải là ngôn ngữ lập trình, mà là ngôn ngữ đánh dấu. HTML sử dụng các "thẻ" (tags) để định nghĩa cấu trúc và nội dung của trang web.</p>
+
+            <h2>2. Cấu trúc cơ bản của HTML</h2>
+            <p>Mọi trang HTML đều có cấu trúc cơ bản như sau:</p>
+            
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Tiêu đề trang&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Xin chào thế giới!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+            <h2>3. Các thẻ HTML phổ biến</h2>
+            
+            <h3>Thẻ.heading</h3>
+            <p>HTML có 6 cấp heading từ <code>&lt;h1&gt;</code> đến <code>&lt;h6&gt;</code>:</p>
+            <pre><code>&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;h3&gt;Heading 3&lt;/h3&gt;</code></pre>
+
+            <h3>Thẻ paragraph</h3>
+            <p>Thẻ <code>&lt;p&gt;</code> dùng để tạo đoạn văn bản:</p>
+            <pre><code>&lt;p&gt;Đây là một đoạn văn bản.&lt;/p&gt;</code></pre>
+
+            <h3>Thẻ link</h3>
+            <p>Thẻ <code>&lt;a&gt;</code> dùng để tạo liên kết:</p>
+            <pre><code>&lt;a href="https://example.com"&gt;Click vào đây&lt;/a&gt;</code></pre>
+
+            <h3>Thẻ image</h3>
+            <p>Thẻ <code>&lt;img&gt;</code> dùng để chèn hình ảnh:</p>
+            <pre><code>&lt;img src="hinh-anh.jpg" alt="Mô tả hình ảnh"&gt;</code></pre>
+
+            <h2>4. Bắt đầu thực hành</h2>
+            <p>Để bắt đầu học HTML, bạn chỉ cần:</p>
+            <ul>
+                <li>Một trình duyệt web (Chrome, Firefox, Edge...)</li>
+                <li>Một trình soạn thảo text (VS Code, Sublime Text...)</li>
+                <li>Tạo file <code>index.html</code> và mở bằng trình duyệt</li>
+            </ul>
+
+            <h2>Kết luận</h2>
+            <p>HTML là nền tảng của mọi trang web. Sau khi nắm vững HTML, bạn có thể học thêm CSS để tạo样式 đẹp hơn và JavaScript để tạo tương tác.</p>
+
+            <div class="post-navigation">
+                <a href="../index.html" class="back-link">← Quay lại trang chủ</a>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Blog Của Tôi. Tất cả quyền được bảo lưu.</p>
+            <div class="social-links">
+                <a href="#">GitHub</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
